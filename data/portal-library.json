@@ -1,0 +1,122 @@
+[
+  {
+    "id": "book-bih01-001",
+    "schoolId": "bih01",
+    "title": "The Blue Umbrella",
+    "author": "Ruskin Bond",
+    "category": "Fiction",
+    "year": 1980,
+    "available": 4,
+    "total": 6,
+    "shelf": "A · 12",
+    "summary": "A small umbrella brings unexpected change to a quiet Himalayan village."
+  },
+  {
+    "id": "book-bih01-002",
+    "schoolId": "bih01",
+    "title": "Wings of Fire",
+    "author": "A. P. J. Abdul Kalam",
+    "category": "Biography",
+    "year": 1999,
+    "available": 3,
+    "total": 5,
+    "shelf": "B · 04",
+    "summary": "An inspiring account of curiosity, perseverance, and a life in science."
+  },
+  {
+    "id": "book-bih01-003",
+    "schoolId": "bih01",
+    "title": "The Hobbit",
+    "author": "J. R. R. Tolkien",
+    "category": "Fantasy",
+    "year": 1937,
+    "available": 2,
+    "total": 4,
+    "shelf": "C · 08",
+    "summary": "An unexpected adventure takes a quiet hobbit far beyond the Shire."
+  },
+  {
+    "id": "book-bih01-004",
+    "schoolId": "bih01",
+    "title": "A Brief History of Time",
+    "author": "Stephen Hawking",
+    "category": "Science",
+    "year": 1988,
+    "available": 2,
+    "total": 3,
+    "shelf": "S · 02",
+    "summary": "A curious journey through space, time, and the universe."
+  },
+  {
+    "id": "book-bih01-005",
+    "schoolId": "bih01",
+    "title": "Malgudi Days",
+    "author": "R. K. Narayan",
+    "category": "Fiction",
+    "year": 1943,
+    "available": 5,
+    "total": 7,
+    "shelf": "A · 06",
+    "summary": "Warm and witty stories from the memorable town of Malgudi."
+  },
+  {
+    "id": "book-bih01-006",
+    "schoolId": "bih01",
+    "title": "The Diary of a Young Girl",
+    "author": "Anne Frank",
+    "category": "Biography",
+    "year": 1947,
+    "available": 1,
+    "total": 4,
+    "shelf": "B · 09",
+    "summary": "A moving account of hope and courage through a young writer's diary."
+  },
+  {
+    "id": "book-bih01-007",
+    "schoolId": "bih01",
+    "title": "The Jungle Book",
+    "author": "Rudyard Kipling",
+    "category": "Adventure",
+    "year": 1894,
+    "available": 3,
+    "total": 5,
+    "shelf": "C · 03",
+    "summary": "Mowgli's adventures unfold in a world full of friendship and discovery."
+  },
+  {
+    "id": "book-bih01-008",
+    "schoolId": "bih01",
+    "title": "Matilda",
+    "author": "Roald Dahl",
+    "category": "Fiction",
+    "year": 1988,
+    "available": 4,
+    "total": 5,
+    "shelf": "A · 15",
+    "summary": "A brilliant young reader discovers that courage can change everything."
+  },
+  {
+    "id": "book-bih02-001",
+    "schoolId": "bih02",
+    "title": "Discovery of India",
+    "author": "Jawaharlal Nehru",
+    "category": "History",
+    "year": 1946,
+    "available": 2,
+    "total": 4,
+    "shelf": "H · 01",
+    "summary": "An exploration of India's history, culture, and ideas."
+  },
+  {
+    "id": "book-bih02-002",
+    "schoolId": "bih02",
+    "title": "Cosmos",
+    "author": "Carl Sagan",
+    "category": "Science",
+    "year": 1980,
+    "available": 3,
+    "total": 4,
+    "shelf": "S · 03",
+    "summary": "A celebration of scientific discovery and our place in the universe."
+  }
+]
