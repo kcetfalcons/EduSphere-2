@@ -1,0 +1,38 @@
+[
+  {
+    "id": "bih01",
+    "name": "Bihar International School",
+    "location": "Patna, Bihar",
+    "principal": "Dr. Anjali Sharma",
+    "students": "1,248",
+    "status": "Active",
+    "addedBy": "Main admin"
+  },
+  {
+    "id": "bih02",
+    "name": "Bihar Inter College",
+    "location": "Gaya, Bihar",
+    "principal": "Rajesh Kumar",
+    "students": "986",
+    "status": "Active",
+    "addedBy": "Main admin"
+  },
+  {
+    "id": "del01",
+    "name": "Delhi Public Academy",
+    "location": "New Delhi, Delhi",
+    "principal": "Neha Verma",
+    "students": "1,560",
+    "status": "Active",
+    "addedBy": "Super admin"
+  },
+  {
+    "id": "pat03",
+    "name": "The Heritage School",
+    "location": "Patna, Bihar",
+    "principal": "Amit Sinha",
+    "students": "842",
+    "status": "Active",
+    "addedBy": "Main admin"
+  }
+]
